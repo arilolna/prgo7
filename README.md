@@ -98,22 +98,6 @@ grpcurl -plaintext -import-path . -proto proto/media.proto \
   -d '{"job_id":"<JOB_ID>"}' \
   localhost:50051 media.MediaService/TrackProgress
 ```
-
-У Postman: New → gRPC, імпортуйте `proto/media.proto`, адреса `localhost:50051`,
-у вкладці Metadata додайте `x-api-key: secret-media-token`.
-
-## Скриншоти
-
-> Додайте сюди власні скриншоти після запуску:
->
-> 1. Лог сервера (запуск, відхилений і прийнятий виклик, стрім).
-> 2. Вивід клієнта (усі кроки без помилок, окрім навмисного негативного сценарію).
-> 3. Запит у Postman або grpcurl.
->
-> `![Сервер](docs/server.png)`
-> `![Клієнт](docs/client.png)`
-> `![grpcurl](docs/grpcurl.png)`
-
 ## Коди статусів
 
 | Ситуація | Код |
